@@ -12,7 +12,7 @@ di **Enterprise Applications (A.A. 2025/2026)**.
 ## Repositories
 
 - [**on-the-road-android**](https://github.com/OnTheRoadProject/on-the-road-android):
-  Applicazione mobile in Kotlin sviluppata con Jetpack Compose.
+  applicazione mobile in Kotlin sviluppata con Jetpack Compose.
 
 - [**on-the-road-frontend**](https://github.com/OnTheRoadProject/on-the-road-frontend):
   piattaforma web realizzata con Angular 20.
